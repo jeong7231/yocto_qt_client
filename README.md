@@ -111,7 +111,7 @@ do_install() {
 FILES:${PN} += "/opt/mybundle/Intel_AI_Qt/*"
 ```
 
-# `drone-at5-image.bb`
+# `drone-qt5-image.bb`
 
 ```bash
 SUMMARY = "RPi4 Qt5 Wayland image for Drone GUI"
